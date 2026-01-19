@@ -16,7 +16,7 @@ export const ScreenLayout: React.FC<ScreenLayoutProps> = ({
       <StatusBar barStyle="light-content" backgroundColor="#000000" />
       <SafeAreaView
         className={`flex-1 ${className}`}
-        edges={["top", "left", "right"]}
+        edges={["top", "left", "right", "bottom"]}
       >
         {children}
       </SafeAreaView>

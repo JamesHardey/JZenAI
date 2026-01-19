@@ -15,13 +15,15 @@ export interface Task {
   isCompleted: boolean;
 }
 
-export interface WeeklyGoal {
+export interface Goal {
   id: string;
   title: string;
   tasks: Task[];
-  startDate: string; // ISO Date of the monday
-  endDate: string; // ISO Date of the sunday
+  startDate: string; // ISO Date
+  endDate: string; // ISO Date
   status: "active" | "completed" | "failed";
+  scope: "daily" | "weekly" | "monthly";
+  type: "ai" | "manual";
 }
 
 export type AIPersonality =
@@ -34,4 +36,10 @@ export interface UserSettings {
   personality: AIPersonality;
   accentColor: "indigo" | "rose" | "emerald" | "amber" | "teal";
   hasCompletedOnboarding: boolean;
+  apiKey?: string;
+}
+
+export interface CoachingAdvice {
+  message: string;
+  actionItem?: string;
 }

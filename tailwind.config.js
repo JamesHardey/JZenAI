@@ -5,6 +5,7 @@ module.exports = {
     "./app/**/*.{js,jsx,ts,tsx}",
     "./src/**/*.{js,jsx,ts,tsx}",
   ],
+  presets: [require("nativewind/preset")],
   theme: {
     extend: {
       colors: {
@@ -27,7 +28,9 @@ module.exports = {
         },
       },
       fontFamily: {
-        sans: ["Inter", "System"],
+        sans: ["Outfit-Regular", "System"],
+        "outfit-medium": ["Outfit-Medium", "System"],
+        "outfit-bold": ["Outfit-Bold", "System"],
         serif: ["Georgia", "System"],
       },
     },

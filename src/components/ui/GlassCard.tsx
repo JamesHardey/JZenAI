@@ -7,6 +7,7 @@ interface GlassCardProps extends ViewProps {
   tint?: "light" | "dark" | "default" | "systemThinMaterialDark";
   children: React.ReactNode;
   className?: string;
+  contentClassName?: string;
 }
 
 export const GlassCard: React.FC<GlassCardProps> = ({
@@ -15,6 +16,7 @@ export const GlassCard: React.FC<GlassCardProps> = ({
   intensity = 30,
   tint = "dark",
   className = "",
+  contentClassName = "p-4",
   ...props
 }) => {
   return (
@@ -28,7 +30,7 @@ export const GlassCard: React.FC<GlassCardProps> = ({
         tint={tint}
         style={StyleSheet.absoluteFill}
       />
-      <View className="p-4 relative z-10">{children}</View>
+      <View className={`relative z-10 ${contentClassName}`}>{children}</View>
     </View>
   );
 };

@@ -1,5 +1,6 @@
 import React from "react";
-import { Pressable, Text, PressableProps, View } from "react-native";
+import { Pressable, PressableProps, View } from "react-native";
+import { ThemedText as Text } from "./ThemedText";
 import Animated, {
   useAnimatedStyle,
   useSharedValue,
